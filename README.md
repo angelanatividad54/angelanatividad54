@@ -8,7 +8,7 @@ My name is Angela Natividad. I am a second-year computer science major. I am rea
 * My skills: Python, JavaScript, C++, Swift, SwiftUI, XCode
 *  I enjoy taking the logic behind the program into features that users can easily interact with and understand.
 
-- **🌱 I’m currently learning ...** C, calculus 3, professional communication in computer science
+- **🌱 I’m currently learning ...** C, Calculus 3, Professional Communication in Computer Science
 - 📫 **contact me:** angelanatividad0514@gmail.com
 
 
