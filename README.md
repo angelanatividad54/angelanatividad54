@@ -1,6 +1,8 @@
 
 ## Hi there! 👋 
-My name is Angela Natividad. I am a second-year computer science major. I am really interested in front end development.
+My name is Angela Natividad. I am a second-year computer science major. 
+A lot of the projects I have created involve designing and coding interactive programs. They provide me with a strong understanding in concepts am currently learning in college. As a computer science student at UIC, I am expanding my programming skills by learning languages such as C and C++. These are important in learning the logic behind how programs work.
+
 * I was interested in computer science since middle school (while taking a computer typing class!)
 * I really like designing interfaces, and coding them to life.
 * My interest in UI/UX stemmed from a project I did for Everyone Can Code Chicago, where I bridged building an app with accessibility
